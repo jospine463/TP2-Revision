@@ -1,5 +1,7 @@
 def initialiser():
-"""Initialise le système."""
-print("Mode rapide activé")
-if __name__ == "__main__":
-initialiser()
+print("Mode complet activé.")
+print("Mode rapide disponible.")
+def optimiser():
+valeur = 5
+resultat = valeur * 2
+print(resultat)
